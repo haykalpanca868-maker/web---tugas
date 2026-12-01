@@ -1,0 +1,857 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JalurKarier — Panduan Profesi, Gaji, Jenjang Karier &amp; Konsultasi AI</title>
+    <meta
+      name="description"
+      content="Platform eksplorasi profesi Programmer, Akuntansi, Polisi, Manager, Dokter, Guru, dan Pilot lengkap dengan rincian gaji, jenjang karier, roadmap, dan konsultasi AI."
+    />
+    <meta property="og:title" content="JalurKarier — Panduan Profesi, Gaji, Jenjang Karier &amp; Konsultasi AI" />
+    <meta
+      property="og:description"
+      content="Platform eksplorasi profesi Programmer, Akuntansi, Polisi, Manager, Dokter, Guru, dan Pilot lengkap dengan rincian gaji, jenjang karier, roadmap, dan konsultasi AI."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/index.css" />
+  </head>
+  <body class="bg-[#F7F7F0] text-[#1B2819] dark:bg-[#0F160E] dark:text-[#F2F5EE] antialiased selection:bg-[#3D6B29] selection:text-white transition-colors duration-200">
+    <!-- =====================================================================
+         TOP BAR (3-Zone Contract)
+         ===================================================================== -->
+    <header class="sticky top-0 z-40 bg-[#F7F7F0]/95 dark:bg-[#0F160E]/95 backdrop-blur-md border-b border-[#DCE3D3] dark:border-[#293827]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-4 sm:gap-8">
+        <!-- Zone 1: Brand Wordmark -->
+        <a
+          href="#hero-section"
+          class="font-display text-lg sm:text-xl font-extrabold tracking-tight text-[#2F5520] dark:text-[#9FD086] whitespace-nowrap shrink-0"
+        >
+          JalurKarier
+        </a>
+
+        <!-- Zone 2: 4 Clean Single-Line Nav Links (Desktop & Tablet) -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-[#52614E] dark:text-[#A9B8A3]">
+          <a href="#welcome-section" class="hover:text-[#1B2819] dark:hover:text-white transition-colors whitespace-nowrap shrink-0">
+            Ringkasan
+          </a>
+          <a href="#showcase-section" class="hover:text-[#1B2819] dark:hover:text-white transition-colors whitespace-nowrap shrink-0">
+            7 Profesi
+          </a>
+          <a href="#dossier-ladder" class="hover:text-[#1B2819] dark:hover:text-white transition-colors whitespace-nowrap shrink-0">
+            Jenjang Karier
+          </a>
+          <a href="#dossier-roadmap" class="hover:text-[#1B2819] dark:hover:text-white transition-colors whitespace-nowrap shrink-0">
+            Roadmap
+          </a>
+        </nav>
+
+        <!-- Zone 3: 1 Primary Action (+ Mobile Nav Toggle on small screens) -->
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            id="header-chat-btn"
+            type="button"
+            class="inline-flex items-center gap-2 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full bg-[#3D6B29] hover:bg-[#2F5520] dark:bg-[#5B9642] dark:hover:bg-[#4B8135] text-white dark:text-[#0F160E] text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+          >
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span>Konsultasi AI</span>
+          </button>
+
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Buka Menu Navigasi"
+            aria-expanded="false"
+            class="md:hidden w-10 h-10 rounded-full border border-[#DCE3D3] dark:border-[#293827] bg-white dark:bg-[#182317] text-[#1B2819] dark:text-[#F2F5EE] flex items-center justify-center cursor-pointer"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" x2="20" y1="6" y2="6"></line>
+              <line x1="4" x2="20" y1="12" y2="12"></line>
+              <line x1="4" x2="20" y1="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Navigation -->
+      <nav
+        id="mobile-nav-drawer"
+        aria-label="Navigasi Mobile"
+        class="hidden md:hidden border-t border-[#DCE3D3] dark:border-[#293827] bg-[#F7F7F0] dark:bg-[#0F160E] px-4 py-3 space-y-1"
+      >
+        <a href="#welcome-section" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-[#1B2819] dark:text-[#F2F5EE] hover:bg-[#EBF1E2] dark:hover:bg-[#182317]">
+          Ringkasan
+        </a>
+        <a href="#showcase-section" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-[#1B2819] dark:text-[#F2F5EE] hover:bg-[#EBF1E2] dark:hover:bg-[#182317]">
+          7 Profesi
+        </a>
+        <a href="#dossier-ladder" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-[#1B2819] dark:text-[#F2F5EE] hover:bg-[#EBF1E2] dark:hover:bg-[#182317]">
+          Jenjang Karier
+        </a>
+        <a href="#dossier-roadmap" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-[#1B2819] dark:text-[#F2F5EE] hover:bg-[#EBF1E2] dark:hover:bg-[#182317]">
+          Roadmap
+        </a>
+      </nav>
+    </header>
+
+    <!-- =====================================================================
+         HERO BANNER (FULL-BLEED EDGE-TO-EDGE) + FLOATING SAGE SEARCH BAR
+         ===================================================================== -->
+    <section id="hero-section" class="pb-8 sm:pb-10">
+      <div class="relative w-full overflow-hidden bg-[#1D2D1A] min-h-[430px] sm:min-h-[500px] lg:min-h-[560px] flex items-center">
+        <img
+          id="hero-banner-img"
+          src="/src/assets/images/hero_manager_office_1796029840226.jpg"
+          alt="Profesional bekerja di ruang kantor modern yang cerah menghadap kota"
+          referrerpolicy="no-referrer"
+          class="absolute inset-0 w-full h-full object-cover object-[68%_center] sm:object-center"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#0E170D]/90 via-[#0E170D]/65 to-[#0E170D]/20"></div>
+
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+          <div class="max-w-2xl space-y-4 sm:space-y-5 text-white">
+            <p class="text-xs sm:text-sm font-medium text-[#D6E8CA]">
+              Panduan 7 Profesi Utama · Gaji, Kualifikasi &amp; Peta Karier
+            </p>
+            <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.12] tracking-tight text-white">
+              Temukan Jalur Karier Terbaik Anda
+            </h1>
+            <p class="text-sm sm:text-base text-[#E9EFE4] leading-relaxed max-w-xl">
+              Bandingkan rincian gaji, syarat pendidikan, jenjang karier 4 tingkat, hingga langkah persiapan nyata untuk profesi Programmer, Akuntansi, Polisi, Manager, Dokter, Guru, dan Pilot.
+            </p>
+            <div class="pt-2">
+              <a
+                href="#showcase-section"
+                class="inline-flex items-center gap-2 px-6 py-3 min-h-[44px] rounded-full bg-[#3D6B29] hover:bg-[#2F5520] text-white text-sm font-semibold border border-white/20 transition-colors whitespace-nowrap"
+              >
+                <span>Jelajahi 7 Profesi</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating Sage Search & Filter Bar -->
+      <div class="relative z-20 -mt-7 sm:-mt-8 max-w-4xl mx-auto px-4 sm:px-6">
+        <form
+          id="search-filter-form"
+          class="bg-[#AEC29B] dark:bg-[#243322] rounded-2xl sm:rounded-full p-2.5 sm:p-3 shadow-xl border border-[#96AE80]/40 dark:border-[#344A31]"
+        >
+          <div class="bg-white dark:bg-[#182317] rounded-xl sm:rounded-full p-1.5 flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+            <div class="flex-1 flex items-center gap-2.5 px-3 py-2 sm:py-1.5 min-h-[44px] min-w-0">
+              <svg class="w-4 h-4 text-[#52614E] dark:text-[#A9B8A3] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input
+                id="profession-search-input"
+                type="text"
+                placeholder="Cari profesi (Programmer, Dokter, Pilot...) atau skill..."
+                class="w-full bg-transparent text-sm text-[#1B2819] dark:text-[#F2F5EE] placeholder:text-[#74836F] focus:outline-none"
+              />
+            </div>
+
+            <div class="h-px sm:h-6 sm:w-px bg-[#DCE3D3] dark:bg-[#293827] mx-2 sm:mx-0"></div>
+
+            <div class="flex items-center gap-2 px-3 py-2 sm:py-1.5 min-h-[44px] sm:w-52 md:w-56">
+              <select
+                id="profession-category-select"
+                aria-label="Filter Kategori Profesi"
+                class="w-full bg-transparent text-sm font-medium text-[#1B2819] dark:text-[#F2F5EE] focus:outline-none cursor-pointer"
+              >
+                <option value="all" class="bg-white dark:bg-[#182317]">Semua Kategori (7)</option>
+                <option value="Teknologi & Bisnis" class="bg-white dark:bg-[#182317]">Teknologi &amp; Bisnis</option>
+                <option value="Layanan Publik" class="bg-white dark:bg-[#182317]">Layanan Publik</option>
+                <option value="Kesehatan & Edukasi" class="bg-white dark:bg-[#182317]">Kesehatan &amp; Edukasi</option>
+              </select>
+            </div>
+
+            <button
+              type="submit"
+              class="px-6 py-2.5 min-h-[44px] rounded-xl sm:rounded-full bg-[#3D6B29] hover:bg-[#2F5520] dark:bg-[#5B9642] dark:hover:bg-[#4B8135] text-white dark:text-[#0F160E] text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              Cari Profesi
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         EDITORIAL WELCOME SECTION + DIRECT 7-PROFESSION QUICK PICKER
+         ===================================================================== -->
+    <section id="welcome-section" class="reveal-on-scroll py-12 sm:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <!-- Framed 2x2 Real Profession Photo Collage -->
+          <div class="lg:col-span-5">
+            <div class="p-3 bg-white dark:bg-[#182317] rounded-2xl border border-[#DCE3D3] dark:border-[#293827] shadow-md">
+              <div class="grid grid-cols-2 gap-2">
+                <div class="relative rounded-xl overflow-hidden aspect-[4/3] bg-[#243322]">
+                  <img
+                    src="/src/assets/images/prof_programmer_1796029839876.jpg"
+                    alt="Programmer"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div class="relative rounded-xl overflow-hidden aspect-[4/3] bg-[#243322]">
+                  <img
+                    src="/src/assets/images/prof_dokter_1796029840938.jpg"
+                    alt="Dokter"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div class="relative rounded-xl overflow-hidden aspect-[4/3] bg-[#243322]">
+                  <img
+                    src="/src/assets/images/prof_guru_1796029842123.jpg"
+                    alt="Guru"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div class="relative rounded-xl overflow-hidden aspect-[4/3] bg-[#243322]">
+                  <img
+                    src="/src/assets/images/prof_pilot_1796029841438.jpg"
+                    alt="Pilot"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Clear Editorial Explanation & Direct 7-Profession Picker -->
+          <div class="lg:col-span-7 space-y-5">
+            <p class="text-xs font-semibold uppercase tracking-wider text-[#3D6B29] dark:text-[#9FD086]">
+              Informasi Terstruktur &amp; Mudah Dibaca
+            </p>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-[#1B2819] dark:text-[#F2F5EE] leading-snug">
+              Semua Fakta Karier Utama Dirangkum dalam Satu Halaman
+            </h2>
+            <p class="text-[15px] sm:text-base text-[#52614E] dark:text-[#A9B8A3] leading-relaxed max-w-2xl">
+              Pilih profesi di bawah ini untuk langsung melihat ringkasan gaji dari tingkat pemula hingga senior, syarat ijazah atau lisensi resmi, 4 tingkat jenjang karier, serta daftar keahlian yang wajib dikuasai.
+            </p>
+
+            <!-- Quick Jump Buttons for All 7 Professions -->
+            <div id="welcome-quick-links" class="flex flex-wrap gap-2 pt-1"></div>
+
+            <div class="pt-2 flex flex-wrap items-center gap-5">
+              <a
+                href="#dossier-root"
+                class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#3D6B29] hover:bg-[#2F5520] dark:bg-[#5B9642] dark:hover:bg-[#4B8135] text-white dark:text-[#0F160E] text-sm font-semibold transition-colors whitespace-nowrap"
+              >
+                <span>Baca Dossier Aktif</span>
+              </a>
+              <button
+                id="welcome-chat-btn"
+                type="button"
+                class="text-sm font-semibold text-[#3D6B29] dark:text-[#9FD086] hover:underline underline-offset-4 cursor-pointer whitespace-nowrap"
+              >
+                Tanya Konsultan AI →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         PROFESSION SHOWCASE GRID (ALL 7 PROFESSIONS VISIBLE & FILTERABLE)
+         ===================================================================== -->
+    <section id="showcase-section" class="reveal-on-scroll bg-[#EBF1E2] dark:bg-[#151F14] border-y border-[#DCE3D3] dark:border-[#293827] py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="space-y-1.5">
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-[#1B2819] dark:text-[#F2F5EE]">
+              Daftar Lengkap 7 Profesi
+            </h2>
+            <p id="showcase-count-text" class="text-sm text-[#52614E] dark:text-[#A9B8A3]">
+              Klik salah satu kartu untuk membuka detail lengkap profesi di bagian bawah
+            </p>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div id="category-tabs" class="inline-flex flex-wrap items-center gap-1 p-1 rounded-xl bg-white/85 dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827]">
+            <button type="button" data-category="all" class="category-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap">
+              Semua (7)
+            </button>
+            <button type="button" data-category="Teknologi & Bisnis" class="category-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap">
+              Teknologi &amp; Bisnis
+            </button>
+            <button type="button" data-category="Layanan Publik" class="category-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap">
+              Layanan Publik
+            </button>
+            <button type="button" data-category="Kesehatan & Edukasi" class="category-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap">
+              Kesehatan &amp; Edukasi
+            </button>
+          </div>
+        </div>
+
+        <!-- 3-Column Card Grid Showing Matching Professions -->
+        <div id="showcase-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <!-- Empty State -->
+        <div id="showcase-empty" class="hidden rounded-2xl bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] p-10 text-center space-y-3">
+          <p class="font-display text-lg font-bold text-[#1B2819] dark:text-[#F2F5EE]">
+            Profesi yang dicari belum ditemukan
+          </p>
+          <p class="text-sm text-[#52614E] dark:text-[#A9B8A3]">
+            Coba kata kunci seperti Programmer, Akuntansi, Polisi, Manager, Dokter, Guru, atau Pilot.
+          </p>
+          <button
+            id="reset-filter-btn"
+            type="button"
+            class="px-5 py-2 rounded-full bg-[#3D6B29] text-white text-xs font-semibold cursor-pointer"
+          >
+            Tampilkan Semua 7 Profesi
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         STICKY DOSSIER SUB-NAV & UTILITY TOOLBAR
+         ===================================================================== -->
+    <div id="dossier-root" class="md:sticky md:top-16 z-30 bg-[#F7F7F0]/95 dark:bg-[#0F160E]/95 backdrop-blur-md border-b border-[#DCE3D3] dark:border-[#293827]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 min-w-0">
+          <span id="sticky-prof-name" class="hidden lg:inline-block font-display text-xs font-extrabold text-[#2F5520] dark:text-[#9FD086] whitespace-nowrap shrink-0 pr-2 border-r border-[#DCE3D3] dark:border-[#293827]">
+            Programmer
+          </span>
+          <nav aria-label="Navigasi Dossier" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar text-xs font-semibold text-[#52614E] dark:text-[#A9B8A3]">
+            <a href="#dossier-overview" class="dossier-subnav-link px-3 py-1.5 rounded-lg hover:bg-[#EBF1E2] dark:hover:bg-[#182317] transition-colors whitespace-nowrap shrink-0">
+              01. Ikhtisar
+            </a>
+            <a href="#dossier-compensation" class="dossier-subnav-link px-3 py-1.5 rounded-lg hover:bg-[#EBF1E2] dark:hover:bg-[#182317] transition-colors whitespace-nowrap shrink-0">
+              02. Gaji
+            </a>
+            <a href="#dossier-regulations" class="dossier-subnav-link px-3 py-1.5 rounded-lg hover:bg-[#EBF1E2] dark:hover:bg-[#182317] transition-colors whitespace-nowrap shrink-0">
+              03. Kualifikasi
+            </a>
+            <a href="#dossier-ladder" class="dossier-subnav-link px-3 py-1.5 rounded-lg hover:bg-[#EBF1E2] dark:hover:bg-[#182317] transition-colors whitespace-nowrap shrink-0">
+              04. Jenjang Karier
+            </a>
+            <a href="#dossier-skills" class="dossier-subnav-link px-3 py-1.5 rounded-lg hover:bg-[#EBF1E2] dark:hover:bg-[#182317] transition-colors whitespace-nowrap shrink-0">
+              05. Tugas &amp; Skill
+            </a>
+            <a href="#dossier-analysis" class="dossier-subnav-link px-3 py-1.5 rounded-lg hover:bg-[#EBF1E2] dark:hover:bg-[#182317] transition-colors whitespace-nowrap shrink-0">
+              06. Plus &amp; Minus
+            </a>
+            <a href="#dossier-roadmap" class="dossier-subnav-link px-3 py-1.5 rounded-lg hover:bg-[#EBF1E2] dark:hover:bg-[#182317] transition-colors whitespace-nowrap shrink-0">
+              07. Roadmap
+            </a>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            id="copy-summary-btn"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] hover:border-[#3D6B29] text-xs font-semibold text-[#1B2819] dark:text-[#F2F5EE] transition-colors whitespace-nowrap cursor-pointer"
+          >
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+              <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+            </svg>
+            <span class="hidden sm:inline">Salin Ringkasan</span>
+          </button>
+
+          <button
+            id="theme-toggle-btn"
+            type="button"
+            aria-label="Ubah Tema Terang atau Gelap"
+            class="w-8 h-8 rounded-lg bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] hover:border-[#3D6B29] text-[#1B2819] dark:text-[#F2F5EE] flex items-center justify-center transition-colors cursor-pointer"
+          >
+            <svg id="theme-icon-sun" class="hidden w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path>
+              <path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path>
+              <path d="m19.07 4.93-1.41 1.41"></path>
+            </svg>
+            <svg id="theme-icon-moon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         MAIN CAREER DOSSIER (7 STRUCTURED SECTIONS + AT-A-GLANCE STRIP)
+         ===================================================================== -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-16">
+      <!-- Active Profession Header + Switcher + 4 Quick Facts -->
+      <div class="space-y-6">
+        <div id="dossier-track-switcher" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#DCE3D3] dark:border-[#293827] pb-6">
+          <div class="space-y-2">
+            <div id="detail-meta-line" class="flex flex-wrap items-center gap-2 text-xs font-medium text-[#52614E] dark:text-[#A9B8A3]"></div>
+            <h2 id="detail-title" class="font-display text-3xl sm:text-4xl font-extrabold text-[#1B2819] dark:text-[#F2F5EE] tracking-tight"></h2>
+            <p id="detail-tagline" class="text-[15px] sm:text-base text-[#52614E] dark:text-[#A9B8A3] max-w-3xl leading-relaxed"></p>
+          </div>
+          <button
+            id="dossier-ask-ai-btn"
+            type="button"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#3D6B29] hover:bg-[#2F5520] dark:bg-[#5B9642] dark:hover:bg-[#4B8135] text-white dark:text-[#0F160E] text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer self-start sm:self-auto"
+          >
+            <span>Tanya AI tentang Profesi Ini</span>
+          </button>
+        </div>
+
+        <!-- Scannable At-A-Glance 4-Metric Strip -->
+        <div class="reveal-on-scroll grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] space-y-1">
+            <p class="text-xs font-semibold text-[#52614E] dark:text-[#A9B8A3]">Estimasi Gaji Awal</p>
+            <p id="summary-entry-salary" class="font-mono-tabular text-sm font-bold text-[#3D6B29] dark:text-[#9FD086]"></p>
+          </div>
+          <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] space-y-1">
+            <p class="text-xs font-semibold text-[#52614E] dark:text-[#A9B8A3]">Jalur Pendidikan</p>
+            <p id="summary-education" class="text-sm font-bold text-[#1B2819] dark:text-[#F2F5EE] line-clamp-2"></p>
+          </div>
+          <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] space-y-1">
+            <p class="text-xs font-semibold text-[#52614E] dark:text-[#A9B8A3]">Pola Jam Kerja</p>
+            <p id="summary-shift" class="text-sm font-bold text-[#1B2819] dark:text-[#F2F5EE] line-clamp-2"></p>
+          </div>
+          <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] space-y-1">
+            <p class="text-xs font-semibold text-[#52614E] dark:text-[#A9B8A3]">Prospek Industri</p>
+            <p id="summary-outlook" class="text-sm font-bold text-[#1B2819] dark:text-[#F2F5EE] line-clamp-2"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 01. Ikhtisar & Profil -->
+      <section id="dossier-overview" class="reveal-on-scroll scroll-mt-36">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+          <div class="lg:col-span-5">
+            <div id="detail-media-frame" class="relative rounded-2xl overflow-hidden h-full min-h-[260px] aspect-[4/3] lg:aspect-auto bg-[#243322] border border-[#DCE3D3] dark:border-[#293827]"></div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
+            <div class="space-y-3">
+              <p class="text-xs font-semibold uppercase tracking-wider text-[#3D6B29] dark:text-[#9FD086]">
+                01. Ikhtisar &amp; Profil Peran
+              </p>
+              <p id="detail-overview" class="text-[15px] sm:text-lg text-[#1B2819] dark:text-[#E8EDE4] leading-relaxed"></p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-5 rounded-2xl bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] space-y-1.5">
+                <p class="text-xs font-semibold text-[#52614E] dark:text-[#A9B8A3]">Fokus Utama Pekerjaan</p>
+                <p id="detail-orientation" class="text-sm font-bold text-[#1B2819] dark:text-[#F2F5EE] leading-snug"></p>
+              </div>
+              <div class="p-5 rounded-2xl bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] space-y-1.5">
+                <p class="text-xs font-semibold text-[#52614E] dark:text-[#A9B8A3]">Rekan Kerja &amp; Kolaborasi</p>
+                <p id="detail-collaboration" class="text-sm font-bold text-[#1B2819] dark:text-[#F2F5EE] leading-snug"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02. Struktur Gaji & Tunjangan -->
+      <section id="dossier-compensation" class="reveal-on-scroll scroll-mt-36 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-[#DCE3D3] dark:border-[#293827] pb-4">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-[#3D6B29] dark:text-[#9FD086]">
+              02. Perkiraan Penghasilan
+            </p>
+            <h3 class="font-display text-xl sm:text-2xl font-extrabold text-[#1B2819] dark:text-[#F2F5EE] mt-1">
+              Struktur Gaji &amp; Paket Tunjangan
+            </h3>
+          </div>
+          <span class="text-xs text-[#52614E] dark:text-[#A9B8A3]">Rata-rata Pasar Nasional &amp; Global</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div class="lg:col-span-8 bg-white dark:bg-[#182317] rounded-2xl border border-[#DCE3D3] dark:border-[#293827] divide-y divide-[#DCE3D3] dark:divide-[#293827]">
+            <div class="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <span class="text-sm font-medium text-[#52614E] dark:text-[#A9B8A3]">Tingkat Awal (Entry Level)</span>
+              <span id="salary-entry" class="font-mono-tabular text-sm sm:text-base font-bold text-[#1B2819] dark:text-[#F2F5EE]"></span>
+            </div>
+            <div class="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <span class="text-sm font-medium text-[#52614E] dark:text-[#A9B8A3]">Tingkat Menengah (Mid-Level)</span>
+              <span id="salary-mid" class="font-mono-tabular text-sm sm:text-base font-bold text-[#1B2819] dark:text-[#F2F5EE]"></span>
+            </div>
+            <div class="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <span class="text-sm font-medium text-[#52614E] dark:text-[#A9B8A3]">Tingkat Senior / Pimpinan</span>
+              <span id="salary-senior" class="font-mono-tabular text-sm sm:text-base font-bold text-[#3D6B29] dark:text-[#9FD086]"></span>
+            </div>
+            <div class="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <span class="text-sm font-medium text-[#52614E] dark:text-[#A9B8A3]">Tolok Ukur Internasional</span>
+              <span id="salary-intl" class="font-mono-tabular text-sm sm:text-base font-bold text-[#1B2819] dark:text-[#F2F5EE]"></span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-4 bg-[#EBF1E2] dark:bg-[#151F14] rounded-2xl border border-[#DCE3D3] dark:border-[#293827] p-6 space-y-2.5">
+            <h4 class="font-display text-sm font-bold text-[#1B2819] dark:text-[#F2F5EE]">
+              Tunjangan &amp; Bonus Tambahan
+            </h4>
+            <p id="detail-allowances" class="text-sm text-[#52614E] dark:text-[#A9B8A3] leading-relaxed"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. Kualifikasi & Regulasi -->
+      <section id="dossier-regulations" class="reveal-on-scroll scroll-mt-36 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-[#DCE3D3] dark:border-[#293827] pb-4">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-[#3D6B29] dark:text-[#9FD086]">
+              03. Syarat Masuk Profesi
+            </p>
+            <h3 class="font-display text-xl sm:text-2xl font-extrabold text-[#1B2819] dark:text-[#F2F5EE] mt-1">
+              Pendidikan, Sertifikasi &amp; Lingkungan Kerja
+            </h3>
+          </div>
+          <span class="text-xs text-[#52614E] dark:text-[#A9B8A3]">Persyaratan Resmi &amp; Praktik</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="p-6 rounded-2xl bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] space-y-2">
+            <h4 class="font-display text-sm font-bold text-[#1B2819] dark:text-[#F2F5EE]">Jalur Pendidikan</h4>
+            <p id="detail-education" class="text-[15px] text-[#52614E] dark:text-[#A9B8A3] leading-relaxed"></p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] space-y-2">
+            <h4 class="font-display text-sm font-bold text-[#1B2819] dark:text-[#F2F5EE]">Lisensi &amp; Sertifikasi</h4>
+            <p id="detail-certifications" class="text-[15px] text-[#52614E] dark:text-[#A9B8A3] leading-relaxed"></p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] space-y-2">
+            <h4 class="font-display text-sm font-bold text-[#1B2819] dark:text-[#F2F5EE]">Jadwal &amp; Lokasi Tugas</h4>
+            <p id="detail-shift" class="text-[15px] text-[#52614E] dark:text-[#A9B8A3] leading-relaxed"></p>
+            <p id="detail-work-env" class="text-xs text-[#74836F] dark:text-[#8DA087] pt-1"></p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] space-y-2">
+            <h4 class="font-display text-sm font-bold text-[#1B2819] dark:text-[#F2F5EE]">Peluang &amp; Prospek Masa Depan</h4>
+            <p id="detail-outlook" class="text-[15px] text-[#3D6B29] dark:text-[#9FD086] font-semibold leading-relaxed"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. Jenjang Karier (#dossier-ladder) -->
+      <section id="dossier-ladder" class="reveal-on-scroll scroll-mt-36 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-[#DCE3D3] dark:border-[#293827] pb-4">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-[#3D6B29] dark:text-[#9FD086]">
+              04. Tangga Kemajuan
+            </p>
+            <h3 class="font-display text-xl sm:text-2xl font-extrabold text-[#1B2819] dark:text-[#F2F5EE] mt-1">
+              Jenjang Karier dari Pemula hingga Pimpinan
+            </h3>
+          </div>
+          <span class="text-xs text-[#52614E] dark:text-[#A9B8A3]">4 Tingkatan Progresi Karier</span>
+        </div>
+
+        <div id="detail-career-ladder" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+      </section>
+
+      <!-- 05. Tugas & Matriks Kompetensi -->
+      <section id="dossier-skills" class="reveal-on-scroll scroll-mt-36 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-[#DCE3D3] dark:border-[#293827] pb-4">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-[#3D6B29] dark:text-[#9FD086]">
+              05. Aktivitas &amp; Kemampuan
+            </p>
+            <h3 class="font-display text-xl sm:text-2xl font-extrabold text-[#1B2819] dark:text-[#F2F5EE] mt-1">
+              Tugas Harian &amp; Keahlian yang Dibutuhkan
+            </h3>
+          </div>
+          <span class="text-xs text-[#52614E] dark:text-[#A9B8A3]">Panduan Persiapan Diri</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div class="lg:col-span-6 bg-white dark:bg-[#182317] rounded-2xl border border-[#DCE3D3] dark:border-[#293827] p-6 space-y-4">
+            <h4 class="font-display text-base font-bold text-[#1B2819] dark:text-[#F2F5EE] border-b border-[#DCE3D3] dark:border-[#293827] pb-3">
+              Tugas Utama Sehari-hari
+            </h4>
+            <ul id="detail-tasks" class="divide-y divide-[#DCE3D3] dark:divide-[#293827]"></ul>
+          </div>
+
+          <div class="lg:col-span-6 space-y-6">
+            <div class="bg-white dark:bg-[#182317] rounded-2xl border border-[#DCE3D3] dark:border-[#293827] p-6 space-y-4">
+              <h4 class="font-display text-base font-bold text-[#1B2819] dark:text-[#F2F5EE] border-b border-[#DCE3D3] dark:border-[#293827] pb-3">
+                Keahlian Teknis (Hard Skills)
+              </h4>
+              <ul id="detail-hard-skills" class="space-y-2.5"></ul>
+            </div>
+
+            <div class="bg-white dark:bg-[#182317] rounded-2xl border border-[#DCE3D3] dark:border-[#293827] p-6 space-y-4">
+              <h4 class="font-display text-base font-bold text-[#1B2819] dark:text-[#F2F5EE] border-b border-[#DCE3D3] dark:border-[#293827] pb-3">
+                Sikap &amp; Keterampilan Sosial (Soft Skills)
+              </h4>
+              <ul id="detail-soft-skills" class="space-y-2.5"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. Keuntungan & Tantangan -->
+      <section id="dossier-analysis" class="reveal-on-scroll scroll-mt-36 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-[#DCE3D3] dark:border-[#293827] pb-4">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-[#3D6B29] dark:text-[#9FD086]">
+              06. Pertimbangan Realistis
+            </p>
+            <h3 class="font-display text-xl sm:text-2xl font-extrabold text-[#1B2819] dark:text-[#F2F5EE] mt-1">
+              Kelebihan &amp; Tantangan Profesi
+            </h3>
+          </div>
+          <span class="text-xs text-[#52614E] dark:text-[#A9B8A3]">Sisi Positif &amp; Risiko Lapangan</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-white dark:bg-[#182317] rounded-2xl border border-[#DCE3D3] dark:border-[#293827] p-6 space-y-4">
+            <h4 class="font-display text-base font-bold text-[#2F5520] dark:text-[#9FD086]">
+              Keuntungan &amp; Keunggulan
+            </h4>
+            <ul id="detail-pros" class="divide-y divide-[#DCE3D3] dark:divide-[#293827]"></ul>
+          </div>
+
+          <div class="bg-white dark:bg-[#182317] rounded-2xl border border-[#DCE3D3] dark:border-[#293827] p-6 space-y-4">
+            <h4 class="font-display text-base font-bold text-[#7B4F1D] dark:text-[#E5B87A]">
+              Tantangan &amp; Risiko Kerja
+            </h4>
+            <ul id="detail-cons" class="divide-y divide-[#DCE3D3] dark:divide-[#293827]"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07. Peta Roadmap Persiapan -->
+      <section id="dossier-roadmap" class="reveal-on-scroll scroll-mt-36 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-[#DCE3D3] dark:border-[#293827] pb-4">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-[#3D6B29] dark:text-[#9FD086]">
+              07. Langkah Persiapan
+            </p>
+            <h3 class="font-display text-xl sm:text-2xl font-extrabold text-[#1B2819] dark:text-[#F2F5EE] mt-1">
+              Roadmap 4 Tahap Menuju Profesional
+            </h3>
+          </div>
+          <span class="text-xs text-[#52614E] dark:text-[#A9B8A3]">Klik salah satu kartu tahap untuk melihat detail syarat</span>
+        </div>
+
+        <div id="roadmap-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+      </section>
+    </main>
+
+    <!-- =====================================================================
+         ROADMAP STAGE DETAIL MODAL
+         ===================================================================== -->
+    <div
+      id="detail-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#0E170D]/70 backdrop-blur-sm"
+    >
+      <div class="w-full max-w-lg max-h-[90dvh] overflow-y-auto rounded-2xl bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] p-5 sm:p-7 shadow-2xl space-y-5">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <span id="modal-stage-badge" class="font-mono-tabular text-xs font-bold text-[#3D6B29] dark:text-[#9FD086]">
+              Tahap 01
+            </span>
+            <h4 id="modal-title" class="font-display text-lg sm:text-xl font-extrabold text-[#1B2819] dark:text-[#F2F5EE] mt-1">
+              Judul Tahapan
+            </h4>
+            <p id="modal-duration" class="font-mono-tabular text-xs text-[#52614E] dark:text-[#A9B8A3] mt-0.5">
+              Estimasi Waktu
+            </p>
+          </div>
+          <button
+            id="modal-close-icon-btn"
+            type="button"
+            aria-label="Tutup Rincian Tahapan"
+            class="w-9 h-9 rounded-lg border border-[#DCE3D3] dark:border-[#293827] flex items-center justify-center text-[#52614E] dark:text-[#A9B8A3] hover:text-[#1B2819] dark:hover:text-white cursor-pointer"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+
+        <p id="modal-desc" class="text-[15px] text-[#1B2819] dark:text-[#DCE3D3] leading-relaxed"></p>
+
+        <div class="p-4 rounded-xl bg-[#F7F7F0] dark:bg-[#151F14] border border-[#DCE3D3] dark:border-[#293827] space-y-2.5">
+          <p class="text-xs font-bold uppercase tracking-wider text-[#1B2819] dark:text-[#F2F5EE]">
+            Target &amp; Kelengkapan Utama
+          </p>
+          <ul id="modal-deliverables" class="space-y-1.5 text-sm text-[#52614E] dark:text-[#A9B8A3]"></ul>
+        </div>
+
+        <div class="text-xs text-[#52614E] dark:text-[#A9B8A3] leading-relaxed">
+          <span class="font-bold text-[#1B2819] dark:text-[#F2F5EE]">Institusi &amp; Rujukan:</span>
+          <span id="modal-resources">-</span>
+        </div>
+
+        <div class="pt-1 flex justify-end">
+          <button
+            id="modal-close-btn"
+            type="button"
+            class="px-5 py-2.5 rounded-full bg-[#3D6B29] hover:bg-[#2F5520] text-white text-xs font-semibold transition-colors cursor-pointer"
+          >
+            Tutup Rincian
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         GEMINI AI CAREER CHATBOT WIDGET
+         ===================================================================== -->
+    <button
+      id="ai-chat-fab"
+      type="button"
+      class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-[#3D6B29] hover:bg-[#2F5520] dark:bg-[#5B9642] dark:hover:bg-[#4B8135] text-white dark:text-[#0F160E] text-xs sm:text-sm font-semibold shadow-xl border border-white/15 transition-transform duration-150 hover:scale-[1.03] active:scale-[0.98] cursor-pointer"
+    >
+      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+      <span>Konsultasi AI</span>
+    </button>
+
+    <div
+      id="ai-chat-backdrop"
+      class="hidden fixed inset-0 z-40 bg-[#0E170D]/60 backdrop-blur-sm sm:hidden"
+    ></div>
+
+    <aside
+      id="ai-chat-window"
+      aria-label="Panel Konsultasi Karier AI"
+      class="hidden fixed inset-x-0 bottom-0 sm:inset-x-auto sm:bottom-5 sm:right-5 z-50 w-full sm:w-[420px] max-w-full sm:max-w-[calc(100vw-2.5rem)] h-[85dvh] sm:h-[560px] max-h-[92dvh] sm:max-h-[85vh] flex flex-col rounded-t-3xl sm:rounded-2xl bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] shadow-2xl overflow-hidden"
+    >
+      <div class="px-4 py-3.5 bg-[#243B1B] dark:bg-[#131E11] text-white flex items-center justify-between border-b border-white/10 shrink-0">
+        <div class="min-w-0 pr-2">
+          <h3 class="font-display text-sm font-bold tracking-tight truncate">Konsultasi Karier Gemini</h3>
+          <p id="ai-active-context-badge" class="text-[11px] text-[#CBE0BD] mt-0.5 truncate">
+            Konteks: Programmer
+          </p>
+        </div>
+        <div class="flex items-center gap-1 shrink-0">
+          <button
+            id="ai-reset-btn"
+            type="button"
+            title="Mulai Ulang Percakapan"
+            aria-label="Mulai Ulang Percakapan"
+            class="w-8 h-8 rounded-lg hover:bg-white/10 text-[#DCE3D3] flex items-center justify-center transition-colors cursor-pointer"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+              <path d="M3 3v5h5"></path>
+            </svg>
+          </button>
+          <button
+            id="ai-close-btn"
+            type="button"
+            title="Tutup Konsultasi"
+            aria-label="Tutup Konsultasi"
+            class="w-8 h-8 rounded-lg hover:bg-white/10 text-[#DCE3D3] flex items-center justify-center transition-colors cursor-pointer"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Quick Prompt Suggestions -->
+      <div class="px-3 py-2 bg-[#F7F7F0] dark:bg-[#131C12] border-b border-[#DCE3D3] dark:border-[#293827] flex gap-2 overflow-x-auto no-scrollbar shrink-0">
+        <button
+          type="button"
+          data-quick-prompt="Bagaimana rincian komponen gaji, tunjangan, dan peluang kerja luar negeri untuk profesi ini?"
+          class="quick-prompt-btn shrink-0 px-2.5 py-1 rounded-lg bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] hover:border-[#3D6B29] text-[11px] font-semibold text-[#1B2819] dark:text-[#F2F5EE] transition-colors cursor-pointer whitespace-nowrap"
+        >
+          Komponen Gaji
+        </button>
+        <button
+          type="button"
+          data-quick-prompt="Apa saja syarat pendidikan, tes masuk, atau lisensi resmi untuk memulai karier di profesi ini?"
+          class="quick-prompt-btn shrink-0 px-2.5 py-1 rounded-lg bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] hover:border-[#3D6B29] text-[11px] font-semibold text-[#1B2819] dark:text-[#F2F5EE] transition-colors cursor-pointer whitespace-nowrap"
+        >
+          Syarat &amp; Lisensi
+        </button>
+        <button
+          type="button"
+          data-quick-prompt="Berikan tips praktis menghadapi seleksi atau wawancara kerja untuk profesi ini."
+          class="quick-prompt-btn shrink-0 px-2.5 py-1 rounded-lg bg-white dark:bg-[#182317] border border-[#DCE3D3] dark:border-[#293827] hover:border-[#3D6B29] text-[11px] font-semibold text-[#1B2819] dark:text-[#F2F5EE] transition-colors cursor-pointer whitespace-nowrap"
+        >
+          Tips Seleksi &amp; Interview
+        </button>
+      </div>
+
+      <!-- Chat Feed -->
+      <div id="ai-chat-messages" class="flex-1 p-4 overflow-y-auto space-y-3 text-xs sm:text-sm min-h-0"></div>
+
+      <!-- Input Form -->
+      <form id="ai-chat-form" class="p-3 border-t border-[#DCE3D3] dark:border-[#293827] bg-white dark:bg-[#182317] flex items-center gap-2 shrink-0">
+        <input
+          id="ai-chat-input"
+          type="text"
+          placeholder="Tulis pertanyaan karier Anda..."
+          autocomplete="off"
+          class="flex-1 px-3.5 py-2.5 rounded-xl bg-[#F7F7F0] dark:bg-[#131C12] border border-[#DCE3D3] dark:border-[#293827] text-xs sm:text-sm text-[#1B2819] dark:text-[#F2F5EE] placeholder:text-[#74836F] focus:outline-none focus:border-[#3D6B29]"
+        />
+        <button
+          id="ai-send-btn"
+          type="submit"
+          aria-label="Kirim Pertanyaan"
+          class="w-10 h-10 rounded-xl bg-[#3D6B29] hover:bg-[#2F5520] disabled:opacity-50 text-white flex items-center justify-center shrink-0 transition-colors cursor-pointer"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m22 2-7 20-4-9-9-4Z"></path>
+            <path d="M22 2 11 13"></path>
+          </svg>
+        </button>
+      </form>
+    </aside>
+
+    <!-- Toast Notification -->
+    <div
+      id="toast-notification"
+      role="status"
+      aria-live="polite"
+      class="hidden fixed bottom-5 left-5 z-50 px-4 py-3 rounded-xl bg-[#1B2819] text-white text-xs font-semibold shadow-xl border border-white/10"
+    >
+      <span id="toast-message">Notifikasi</span>
+    </div>
+
+    <!-- Quiet Footer -->
+    <footer class="border-t border-[#DCE3D3] dark:border-[#293827] bg-[#EBF1E2]/60 dark:bg-[#131C12] py-10 mt-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#52614E] dark:text-[#A9B8A3]">
+        <div class="space-y-1">
+          <p class="font-display text-sm font-bold text-[#1B2819] dark:text-[#F2F5EE]">JalurKarier</p>
+          <p>Panduan eksplorasi karier untuk Programmer, Akuntansi, Polisi, Manager, Dokter, Guru, dan Pilot.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-5">
+          <a href="#showcase-section" class="hover:text-[#1B2819] dark:hover:text-white transition-colors">Daftar Profesi</a>
+          <a href="#dossier-ladder" class="hover:text-[#1B2819] dark:hover:text-white transition-colors">Jenjang Karier</a>
+          <a href="#dossier-roadmap" class="hover:text-[#1B2819] dark:hover:text-white transition-colors">Roadmap</a>
+          <span>© 2026 JalurKarier</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

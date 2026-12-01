@@ -1,0 +1,6 @@
+{
+  "name": "HijauKarier — Eksplorasi Karier & Arsitektur Berkelanjutan",
+  "description": "Platform eksplorasi profesi, struktur gaji, jenjang karier, roadmap, dan konsultasi karier AI di bidang arsitektur hijau, energi terbarukan, dan properti berkelanjutan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
