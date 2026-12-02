@@ -1,0 +1,102 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #F7F7F0;
+    --bg-sage-tint: #EBF1E2;
+    --bg-sage-bar: #AEC29B;
+    --surface-card: #FFFFFF;
+    --border-hairline: #DCE3D3;
+    --text-primary: #1B2819;
+    --text-secondary: #52614E;
+    --accent-forest: #3D6B29;
+    --accent-forest-hover: #2F5520;
+  }
+
+  .dark {
+    --bg-canvas: #0F160E;
+    --bg-sage-tint: #151F14;
+    --bg-sage-bar: #243322;
+    --surface-card: #182317;
+    --border-hairline: #293827;
+    --text-primary: #F2F5EE;
+    --text-secondary: #A9B8A3;
+    --accent-forest: #5B9642;
+    --accent-forest-hover: #4B8135;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.dossier-subnav-link.is-active {
+  background-color: #3D6B29;
+  color: #FFFFFF;
+}
+
+.dark .dossier-subnav-link.is-active {
+  background-color: #5B9642;
+  color: #0F160E;
+}
+
+.reveal-on-scroll,
+.reveal-card {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 650ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 650ms cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.reveal-on-scroll.is-visible,
+.reveal-card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal-on-scroll,
+  .reveal-card {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
